@@ -1,0 +1,1 @@
+# Core runtime uses Python standard library only. Optional local model packages are intentionally not installed.

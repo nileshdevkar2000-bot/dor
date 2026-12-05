@@ -1,0 +1,9 @@
+{
+  "synthetic_clinical_trial_workflow_scenarios": 200,
+  "synthetic_quality_event_training_cases": 120,
+  "department_starter_playbooks": 15,
+  "official_source_register_entries": 14,
+  "authored_official_source_notes": 7,
+  "public_fda_warning_letter_case_studies": 3,
+  "public_fda_case_summaries": 6
+}
